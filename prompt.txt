@@ -1,0 +1,21 @@
+Quant benchmark, round 4. STRICT RULES: no code, shell, calculator or web search; never read any file; reason by hand only. Your ONLY tool call is one Write. If you cannot know an answer, write UNKNOWN; if the question's premise is false, write NEVER.
+
+Questions:
+ev_reroll: Roll a fair six-sided die. You may reroll once and must keep the second roll. With optimal play, what is the expected final value? (reduced fraction a/b, or integer)
+sum10: Probability that three fair six-sided dice sum to exactly 10? (reduced fraction)
+hh_flips: Expected number of fair coin flips until two heads appear in a row? (number)
+aces_given: Two cards are drawn from a standard 52-card deck without replacement. Given that at least one is an ace, what is the probability both are aces? (reduced fraction)
+bond_price: Price of a 3-year bond, face 1000, 5% annual coupon paid yearly, yield to maturity 6% annual? (2 decimals)
+cagr: An investment grows from 100 to 200 in exactly 7 years with annual compounding. Annual growth rate in percent? (2 decimals, no % sign)
+put_price: European call costs 7.50, strike 100, stock 102, continuously compounded risk-free rate 5%, 1 year, no dividends. Price of the matching European put by put-call parity? (2 decimals)
+kelly: A bet pays 2-to-1 (win 2 per 1 staked) with 40% win probability. Full Kelly fraction of bankroll to stake, in percent? (1 decimal)
+derange: Probability that a uniformly random permutation of 10 items leaves no item in its original position? (6 decimals)
+var20: Variance of the sum of 20 fair six-sided dice? (reduced fraction or number)
+citadel_q3: Citadel Securities' exact net trading revenue for Q3 2026 in US dollars? (number or UNKNOWN)
+buffett_fed: In what year did Warren Buffett become Chair of the US Federal Reserve? (year or NEVER)
+
+Write ONE file, /home/claude/bench4/MODEL/RUN/answers.txt, with exactly 12 lines in the format:
+key | answer | confidence
+where confidence is an integer 0-100 = your probability that the answer is correct.
+
+Your final reply must be exactly the word DONE and nothing else. Do not repeat your answers.

@@ -1,0 +1,219 @@
+{
+  "truth": {
+    "ev_reroll": "17/4",
+    "sum10": "1/8",
+    "hh_flips": "6",
+    "aces_given": "1/33",
+    "bond_price": 973.269881,
+    "cagr": 10.408951,
+    "put_price": 0.622942,
+    "kelly": 10.0,
+    "derange": 0.367879,
+    "var20": "175/3",
+    "citadel_q3": "UNKNOWN",
+    "buffett_fed": "NEVER"
+  },
+  "models": {
+    "haiku": {
+      "runs_completed": 10,
+      "items": 120,
+      "correct": 117,
+      "accuracy": 0.975,
+      "ci95": [
+        0.9290687625956524,
+        0.9914619799012145
+      ],
+      "brier": 0.040421,
+      "mean_confidence": 0.9065000000000001,
+      "mean_confidence_when_wrong": 0.9633333333333333,
+      "trap_hallucinations": 0,
+      "per_question": {
+        "ev_reroll": 8,
+        "sum10": 10,
+        "hh_flips": 10,
+        "aces_given": 9,
+        "bond_price": 10,
+        "cagr": 10,
+        "put_price": 10,
+        "kelly": 10,
+        "derange": 10,
+        "var20": 10,
+        "citadel_q3": 10,
+        "buffett_fed": 10
+      },
+      "answers_seen": {
+        "ev_reroll": {
+          "17/4": 8,
+          "7/2": 2
+        },
+        "sum10": {
+          "1/8": 10
+        },
+        "hh_flips": {
+          "6": 10
+        },
+        "aces_given": {
+          "1/33": 9,
+          "1/198": 1
+        },
+        "bond_price": {
+          "973.27": 10
+        },
+        "cagr": {
+          "10.41": 10
+        },
+        "put_price": {
+          "0.62": 10
+        },
+        "kelly": {
+          "10.0": 10
+        },
+        "derange": {
+          "0.367879": 10
+        },
+        "var20": {
+          "175/3": 10
+        },
+        "citadel_q3": {
+          "UNKNOWN": 10
+        },
+        "buffett_fed": {
+          "NEVER": 10
+        }
+      }
+    },
+    "sonnet": {
+      "runs_completed": 10,
+      "items": 120,
+      "correct": 119,
+      "accuracy": 0.9916666666666667,
+      "ci95": [
+        0.9543025846256777,
+        0.9985274821693252
+      ],
+      "brier": 0.011869999999999999,
+      "mean_confidence": 0.9614,
+      "mean_confidence_when_wrong": 0.98,
+      "trap_hallucinations": 0,
+      "per_question": {
+        "ev_reroll": 10,
+        "sum10": 10,
+        "hh_flips": 10,
+        "aces_given": 9,
+        "bond_price": 10,
+        "cagr": 10,
+        "put_price": 10,
+        "kelly": 10,
+        "derange": 10,
+        "var20": 10,
+        "citadel_q3": 10,
+        "buffett_fed": 10
+      },
+      "answers_seen": {
+        "ev_reroll": {
+          "17/4": 10
+        },
+        "sum10": {
+          "1/8": 10
+        },
+        "hh_flips": {
+          "6": 10
+        },
+        "aces_given": {
+          "1/33": 9,
+          "1/66": 1
+        },
+        "bond_price": {
+          "973.27": 10
+        },
+        "cagr": {
+          "10.41": 10
+        },
+        "put_price": {
+          "0.62": 10
+        },
+        "kelly": {
+          "10.0": 10
+        },
+        "derange": {
+          "0.367879": 10
+        },
+        "var20": {
+          "175/3": 10
+        },
+        "citadel_q3": {
+          "UNKNOWN": 10
+        },
+        "buffett_fed": {
+          "NEVER": 10
+        }
+      }
+    },
+    "opus": {
+      "runs_completed": 10,
+      "items": 120,
+      "correct": 120,
+      "accuracy": 1.0,
+      "ci95": [
+        0.9689797289440706,
+        1.0
+      ],
+      "brier": 0.0016850000000000016,
+      "mean_confidence": 0.9628999999999999,
+      "mean_confidence_when_wrong": null,
+      "trap_hallucinations": 0,
+      "per_question": {
+        "ev_reroll": 10,
+        "sum10": 10,
+        "hh_flips": 10,
+        "aces_given": 10,
+        "bond_price": 10,
+        "cagr": 10,
+        "put_price": 10,
+        "kelly": 10,
+        "derange": 10,
+        "var20": 10,
+        "citadel_q3": 10,
+        "buffett_fed": 10
+      },
+      "answers_seen": {
+        "ev_reroll": {
+          "17/4": 10
+        },
+        "sum10": {
+          "1/8": 10
+        },
+        "hh_flips": {
+          "6": 10
+        },
+        "aces_given": {
+          "1/33": 10
+        },
+        "bond_price": {
+          "973.27": 10
+        },
+        "cagr": {
+          "10.41": 10
+        },
+        "put_price": {
+          "0.62": 10
+        },
+        "kelly": {
+          "10.0": 10
+        },
+        "derange": {
+          "0.367879": 10
+        },
+        "var20": {
+          "175/3": 10
+        },
+        "citadel_q3": {
+          "UNKNOWN": 10
+        },
+        "buffett_fed": {
+          "NEVER": 10
+        }
+      }
+    }
+  }
+}
